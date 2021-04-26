@@ -7,7 +7,7 @@ Once created, it will setup the app with the default main menu and color setting
 **ShowMainMenu():**
 Clears the current View and makes the application return to the Main Menu.
 
-```javascript
+```c#
 Controller.ShowMainMenu();
 ```
 
