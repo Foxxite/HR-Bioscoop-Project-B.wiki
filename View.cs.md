@@ -5,6 +5,7 @@ Base View Class. Define default behavior for any view.
 
 Parameter names:
 * Controller
+
 Reference to the application controller.
 
 * Title
