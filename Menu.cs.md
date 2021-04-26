@@ -3,7 +3,7 @@ Class menu : Renders and handles user input for a full screen console menu
 Menu() : Setups the menu class with basic info based on view
 
 ```C#
-Menu.menu();
+Menu.Menu();
 ```
 AddMenuOption(): Adds an option to the menu
 
@@ -26,7 +26,7 @@ Menu.AddMenuOptions();
 Render(): Triggers rendering of the menu and the handling of user input
 
 ```C#
-Menu.Render
+Menu.Render();
 ```
 
 RenderMenu(): Renders the menu
