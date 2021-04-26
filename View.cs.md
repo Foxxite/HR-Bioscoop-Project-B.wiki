@@ -3,19 +3,16 @@
 **View Class:** 
 Base View Class. Define default behavior for any view.
 
-Parameter name:
+Parameter names:
 * Controller
 Reference to the application controller.
 
-Parameter name:
 * Title
 Title of view.
 
-Parameter name:
 * SubTitle
 Sub title of view.
 
-Parameter name:
 * PermLevel
 Permission level needed to view View, default 0 (everyone).
 
