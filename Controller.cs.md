@@ -39,16 +39,68 @@ public void ShowMainMenu()
 Clears the current View and makes the application show the supplied View.
 Parameter name: "newView". This is the View to use.
 
+```javascript
+public void SwitchView(View newView)
+        {
+            ClearScreen();
+            CurrentView = newView;
+            newView.Render();
+        }
+```
+
 **ClearScreen():**
 Removes all content from the window.
 Will be called when a view is about to be switched.
 This operation can not be undone, only call when you absolutely need to clear the screen.
 
+```javascript
+public void ClearScreen()
+        {
+            Console.Clear();
+            Console.ForegroundColor = ConsoleColor.White;
+            Console.BackgroundColor = ConsoleColor.Black;
+        }
+```
+
 **About():**
 Shows a crude about message.
+
+```javascript
+private void About()
+        {
+            ClearScreen();
+
+            Console.ForegroundColor = ConsoleColor.Yellow;
+            Console.WriteLine("Cinema App \n");
+
+            Console.ForegroundColor = ConsoleColor.Green;
+            Console.WriteLine("Created by: INF1C Groep 3\n\n");
+
+            Console.ForegroundColor = ConsoleColor.Gray;
+            Console.WriteLine("Press any key to return to the Main Menu.");
+            
+            Console.ReadKey();
+            ShowMainMenu();
+        }
+```
 
 **CloseApp():**
 Closes the app.
 
+```javascript
+private void CloseApp()
+        {
+            Environment.Exit(1);
+        }
+```
+
 **LogOut():**
 Log out the current user.
+
+```javascript
+private void LogOut()
+        {
+            CurrentUser = null;
+            ShowMainMenu();
+        }
+```
