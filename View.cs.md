@@ -1,4 +1,4 @@
-## File name: Controller.cs
+## File name: View.cs
 
 **View Class:** 
 
