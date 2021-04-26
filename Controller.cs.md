@@ -15,7 +15,7 @@ Controller.ShowMainMenu();
 Clears the current View and makes the application show the supplied View.
 Parameter name: "newView". This is the View to use.
 
-```javascript
+```c#
 Controller.SwitchView(filename);
 ```
 
@@ -24,27 +24,27 @@ Removes all content from the window.
 Will be called when a view is about to be switched.
 This operation can not be undone, only call when you absolutely need to clear the screen.
 
-```javascript
+```c#
 Controller.ClearScreen();
 ```
 
 **About():**
 Shows a crude about message.
 
-```javascript
+```c#
 Controller.About();
 ```
 
 **CloseApp():**
 Closes the app.
 
-```javascript
+```c#
 Controller.CloseApp();
 ```
 
 **LogOut():**
 Log out the current user.
 
-```javascript
+```c#
 Controller.LogOut();
 ```
