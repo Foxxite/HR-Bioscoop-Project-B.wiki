@@ -7,6 +7,34 @@ Once created, it will setup the app with the default main menu and color setting
 **ShowMainMenu():**
 Clears the current View and makes the application return to the Main Menu.
 
+```javascript
+public void ShowMainMenu()
+        {
+            Menu mainMenu = new Menu(this, "Main Menu");
+
+            // Show options if user isn't logged in.
+            if(CurrentUser == null)
+            {
+                mainMenu.AddMenuOption("Register New Account", new Action(ShowRegistationScreen));
+                mainMenu.AddMenuOption("Login with existing account", new Action(ShowLoginScreen));
+            }
+            // Show options if user is logged in.
+            else
+            {
+                mainMenu.AddMenuOption("View Current Movies", new Action(ViewMovies));
+                mainMenu.AddMenuOption("View account information", new Action(ViewUserInfo));
+                mainMenu.AddMenuOption("Change account information", new Action(ChangeUserInfo));
+                mainMenu.AddMenuOption("Log out", new Action(LogOut));
+            }
+            
+            //Always show those options
+            mainMenu.AddMenuOption("About", new Action(About));
+            mainMenu.AddMenuOption("Exit", new Action(CloseApp));
+
+            SwitchView(mainMenu);
+        }
+```
+
 **SwitchView(View newView):**
 Clears the current View and makes the application show the supplied View.
 Parameter name: "newView". This is the View to use.
