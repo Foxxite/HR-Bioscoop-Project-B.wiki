@@ -27,7 +27,19 @@ Datastore.AddItem();
 SaveItemData(): Saves the data from an item
 
 ```C#
-Datastore.ItemData();
+Datastore.SaveItemData();
+
+```
+AddMovie(): Adds a movie to the datastore
+
+```C#
+Datastore.AddItem();
+```
+
+SaveMovieData(): Saves the data from the movie into the database
+
+```C#
+Datastore.SaveMovieData();
 ```
 
 GetUsers(): Shows the current users
@@ -35,6 +47,7 @@ GetUsers(): Shows the current users
 ```C#
 Datastore.GetUsers();
 ```
+
 
 GetItems(): Shows the current items
 
