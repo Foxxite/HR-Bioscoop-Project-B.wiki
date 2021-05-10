@@ -33,7 +33,7 @@ Datastore.SaveItemData();
 AddMovie(): Adds a movie to the datastore
 
 ```C#
-Datastore.AddItem();
+Datastore.AddMovie();
 ```
 
 SaveMovieData(): Saves the data from the movie into the database
